@@ -1,6 +1,3 @@
-# `README.md`
-
-
 <div align="center">
 
 # CVE-2026-58882 — Android "SMS of Death"
@@ -102,7 +99,7 @@ flowchart LR
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/cve-2026-58882-poc && cd cve-2026-58882-poc
+git clone https://github.com/DeadCoder-404/AndroidExpro-.git && cd AndroidExpro-.
 pip install -r requirements.txt        # pyserial>=3.5
 
 ./main.py --list-variants               # built-in payloads
@@ -178,8 +175,6 @@ W ActivityManager: Process com.android.phone (pid 3121) has died
 
 Then `adb shell pidof com.android.phone` returns a **new** PID and the radio re-attaches.
 
-<img src="docs/logcat.png" alt="logcat: NegativeArraySizeException in WapPushOverSms" width="760">
-
 ## Detection & mitigation
 
 - Patch level **2026-11-01 or later** (`ro.build.version.security_patch`).
@@ -187,13 +182,6 @@ Then `adb shell pidof com.android.phone` returns a **new** PID and the radio re-
 - Temporary device-side workaround: Xposed module `io.github.plushyushy.wapvoid`.
 - Recover a device stuck in a crash loop: remove the poisoned WAP Push record from
   `/data/data/com.providers.telephony/databases/mmssms.db` (needs root/ADB).
-
-## Screenshots
-
-| | |
-|---|---|
-| <img src="docs/screen-scan.png" width="360"> | <img src="docs/screen-send.png" width="360"> |
-| `--scan` finding the dongle | sending the trigger PDU |
 
 ## References
 
