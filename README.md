@@ -3,8 +3,6 @@
 
 <div align="center">
 
-<img src="docs/banner.png" alt="CVE-2026-58882 — Android SMS of Death" width="820">
-
 # CVE-2026-58882 — Android "SMS of Death"
 
 **Zero-click telephony DoS via a malformed WAP Push data SMS**
@@ -16,7 +14,7 @@
 [![Python](https://img.shields.io/badge/python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=1c1c1c)](#quick-start)
 [![Transport](https://img.shields.io/badge/transport-AT%20modem%20%C2%B7%20PDU%20mode-555?style=flat-square&labelColor=1c1c1c)](#hardware)
 
-<img src="docs/crash.gif" alt="com.android.phone dying after the trigger SMS" width="480">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1Km1Zu4CzNX7BKYclbIwlT3iPlgPz-SdloNhF4v2oPTbemaVXaJ5_GeR&s=10" alt="com.android.phone dying after the trigger SMS" width="480">
 
 <sub>Target `com.android.phone` dying ~1 s after the crafted port-2948 SMS lands.</sub>
 
@@ -73,7 +71,7 @@ UDH              06 05 04 0B 84 0B 84      ; dst 2948, src 2948
 WSP              01 06 88 80 80 80 00 BE
 ```
 
-<img src="docs/packet.png" alt="Frame layout: SMS-SUBMIT → UDH port 2948 → 8-byte WSP Push" width="760">
+<img src="https://media.tenor.com/C21RbE2ss4oAAAAM/awesome-verygood.gif" alt="Frame layout: SMS-SUBMIT → UDH port 2948 → 8-byte WSP Push" width="760">
 
 ## Project layout
 
