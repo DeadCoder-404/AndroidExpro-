@@ -18,8 +18,8 @@ BANNER = rf"""
 {C.R} / /__/  __/ /_/ /\__ \    / /_/ __ \/ __ \/ __/ /_/ / _  / __/
 {C.R} \___/\___/\____/____/    \__/\____/\____/\__/\____/\_,_/\__/
 {C.D}
-{C.CY}   CVE-2026-58882 :: Android "SMS of Death" PoC  v{VERSION}{C.D}
-{C.CY}   WapPushOverSms.decodeWapPdu() uintvar -> int overflow{C.D}
+{C.CY}   Dead coder :: Android "SMS of Death" PoC  v{VERSION}{C.D}
+{C.CY}   NASA CYEBER HACKERS {C.D}
 {C.Y}   port-2948 data SMS | 8-byte WSP Push PDU | zero-click DoS{C.D}
 """
 
