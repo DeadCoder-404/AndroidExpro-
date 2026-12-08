@@ -79,7 +79,6 @@ cve-2026-58882-poc/
 ├── payload.py         # WSP Push PDU + named variants
 ├── binary.py          # SMS-SUBMIT TPDU / UDH port addressing / hexdump
 ├── scanner_modem.py   # serial discovery, AT probing, CMGS transmission
-└── docs/              # banner.png · crash.gif · packet.png
 ```
 
 ```mermaid
