@@ -1,6 +1,6 @@
 # `README.md`
 
-```markdown
+
 <div align="center">
 
 <img src="docs/banner.png" alt="CVE-2026-58882 — Android SMS of Death" width="820">
